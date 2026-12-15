@@ -103,7 +103,7 @@ function App() {
   }, [isGameWon, isGameLost])
 
   const onChar = (value: string) => {
-    if (currentGuess.length < 9 && guesses.length < 6 && !isGameWon) {
+    if (currentGuess.length < 9 && guesses.length < 6 && !isGameWon && !isGameLost) {
       setCurrentGuess(`${currentGuess}${value}`)
     }
   }
@@ -141,7 +141,7 @@ function App() {
         return setIsGameWon(true)
       }
 
-      if (guesses.length === 9) {
+      if (guesses.length === 5) {
         setStats(addStatsForCompletedGame(stats, guesses.length + 1))
         setIsGameLost(true)
       }
