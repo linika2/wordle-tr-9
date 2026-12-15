@@ -1,4 +1,4 @@
-export const WORDS = [
+export const VALIDGUESSES = [
   'kütüphane',
   'matematik',
   'teknoloji',
