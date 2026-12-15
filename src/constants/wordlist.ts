@@ -1,4 +1,7 @@
 export const WORDS = [
+  'kastamonu',
+  'humbaracı',
+  'dekoratif',
   'kütüphane',
   'matematik',
   'teknoloji',
