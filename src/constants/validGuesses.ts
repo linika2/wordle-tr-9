@@ -1,4 +1,7 @@
 export const VALIDGUESSES = [
+  'kastamonu',
+  'humbaracı',
+  'dekoratif',
   'kütüphane',
   'matematik',
   'teknoloji',
