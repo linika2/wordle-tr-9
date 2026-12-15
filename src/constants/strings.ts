@@ -1,4 +1,4 @@
-export const GAME_TITLE = 'GAME'
+export const GAME_TITLE = 'Wordle 9 Harfli'
 
 export const WIN_MESSAGES = ['İyi iş!', 'Harika', 'Aferin!']
 export const GAME_COPIED_MESSAGE = 'Oyun panoya kopayalandı!'
