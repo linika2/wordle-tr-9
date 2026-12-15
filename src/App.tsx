@@ -152,7 +152,6 @@ function App() {
     <div className="py-8 max-w-7xl mx-auto sm:px-6 lg:px-8">
       <div className="flex w-80 mx-auto items-center mb-8 mt-12">
         <h1 className="text-xl grow font-bold dark:text-white">{GAME_TITLE}</h1>
-        
 </h1>
 <button
   onClick={() => window.location.reload()}
@@ -160,7 +159,6 @@ function App() {
 >
   Yeni Kelime
 </button>
-        
         <SunIcon
           className="h-6 w-6 cursor-pointer dark:stroke-white"
           onClick={() => handleDarkMode(!isDarkMode)}
